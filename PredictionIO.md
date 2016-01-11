@@ -11,16 +11,16 @@ Installation path (/Users/borealdev/PredictionIO): <br>
 
 ```$ bash -c "$(curl -s https://install.prediction.io/install.sh)"```
 
-Welcome to PredictionIO 0.9.5!
-Mac OS detected!
-Using user: borealdev
-Where would you like to install PredictionIO?
-Installation path (/Users/borealdev/PredictionIO): 
-Vendor path (/Users/borealdev/PredictionIO/vendors): 
-Please choose between the following sources (1, 2 or 3):
-1) PostgreSQL
-2) MySQL
-3) Elasticsearch + HBase
+Welcome to PredictionIO 0.9.5!<br>
+Mac OS detected!<br>
+Using user: borealdev<br>
+Where would you like to install PredictionIO?<br>
+Installation path (/Users/borealdev/PredictionIO): <br>
+Vendor path (/Users/borealdev/PredictionIO/vendors): <br>
+Please choose between the following sources (1, 2 or 3):<br>
+1) PostgreSQL<br>
+2) MySQL<br>
+3) Elasticsearch + HBase<br>
 ```#? 2```
 Receive updates? [Y/n] n
 --------------------------------------------------------------------------------
