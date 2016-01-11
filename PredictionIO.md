@@ -3,10 +3,10 @@
 
 >
 Welcome to PredictionIO 0.9.5!<br>
-Mac OS detected!
-Using user: borealdev
-Where would you like to install PredictionIO?
-Installation path (/Users/borealdev/PredictionIO): 
+Mac OS detected!<br>
+Using user: borealdev<br>
+Where would you like to install PredictionIO?<br>
+Installation path (/Users/borealdev/PredictionIO): <br>
 >
 
 ```$ bash -c "$(curl -s https://install.prediction.io/install.sh)"```
