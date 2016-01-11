@@ -3,9 +3,13 @@
 
 >
 Welcome to PredictionIO 0.9.5!
+
 Mac OS detected!
+
 Using user: borealdev
+
 Where would you like to install PredictionIO?
+
 Installation path (/Users/borealdev/PredictionIO): 
 >
 
