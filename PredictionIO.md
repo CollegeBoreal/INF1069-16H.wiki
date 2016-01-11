@@ -15,6 +15,7 @@ Please choose between the following sources (1, 2 or 3):<br>
 3) Elasticsearch + HBase<br>
 >
 ```#? 2```
+
 Receive updates? [Y/n] n
 >
 --------------------------------------------------------------------------------<br>
