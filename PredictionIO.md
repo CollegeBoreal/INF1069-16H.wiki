@@ -7,31 +7,25 @@ Mac OS detected!<br>
 Using user: borealdev<br>
 Where would you like to install PredictionIO?<br>
 Installation path (/Users/borealdev/PredictionIO): <br>
->
-
-```$ bash -c "$(curl -s https://install.prediction.io/install.sh)"```
-
-Welcome to PredictionIO 0.9.5!<br>
-Mac OS detected!<br>
-Using user: borealdev<br>
-Where would you like to install PredictionIO?<br>
 Installation path (/Users/borealdev/PredictionIO): <br>
 Vendor path (/Users/borealdev/PredictionIO/vendors): <br>
 Please choose between the following sources (1, 2 or 3):<br>
 1) PostgreSQL<br>
 2) MySQL<br>
 3) Elasticsearch + HBase<br>
+>
 ```#? 2```
 Receive updates? [Y/n] n
---------------------------------------------------------------------------------
-OK, looks good!
-You are going to install PredictionIO to: /Users/borealdev/PredictionIO
-Vendor applications will go in: /Users/borealdev/PredictionIO/vendors
-
-Spark: /Users/boreal-300098957/PredictionIO/vendors/spark-1.5.1
-Select your linux distribution:
-1) Debian/Ubuntu
-2) Other
+>
+--------------------------------------------------------------------------------<br>
+OK, looks good!<br>
+You are going to install PredictionIO to: /Users/borealdev/PredictionIO<br>
+Vendor applications will go in: /Users/borealdev/PredictionIO/vendors<br>
+<br>
+Spark: /Users/boreal-300098957/PredictionIO/vendors/spark-1.5.1<br>
+Select your linux distribution:<br>
+1) Debian/Ubuntu<br>
+2) Other<br>
 ```#? 2```
 Locating JAVA_HOME...
 Found: /Library/Java/JavaVirtualMachines/jdk1.8.0_66.jdk/Contents/Home
