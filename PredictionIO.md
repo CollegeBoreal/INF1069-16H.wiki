@@ -27,13 +27,17 @@ Spark: /Users/boreal-300098957/PredictionIO/vendors/spark-1.5.1<br>
 Select your linux distribution:<br>
 1) Debian/Ubuntu<br>
 2) Other<br>
+>
 ```#? 2```
-Locating JAVA_HOME...
-Found: /Library/Java/JavaVirtualMachines/jdk1.8.0_66.jdk/Contents/Home
-Your Java version is: 1.8.0_66
-JAVA_HOME is now set to: /Library/Java/JavaVirtualMachines/jdk1.8.0_66.jdk/Contents/Home
-Starting PredictionIO setup in: /Users/boreal-300098957/PredictionIO
-Downloading PredictionIO...
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
-  6 89.7M    6 6067k    0     0  33241      0  0:47:10  0:03:06  0:44:04 49230
+
+>
+Locating JAVA_HOME...<br>
+Found: /Library/Java/JavaVirtualMachines/jdk1.8.0_66.jdk/Contents/Home<br>
+Your Java version is: 1.8.0_66<br>
+JAVA_HOME is now set to: /Library/Java/JavaVirtualMachines/jdk1.8.0_66.jdk/Contents/Home<br>
+Starting PredictionIO setup in: /Users/borealdev/PredictionIO<br>
+Downloading PredictionIO...<br>
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current<br>
+                                 Dload  Upload   Total   Spent    Left  Speed<br>
+  6 89.7M    6 6067k    0     0  33241      0  0:47:10  0:03:06  0:44:04 49230<br>
+>
