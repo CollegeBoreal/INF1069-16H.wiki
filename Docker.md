@@ -3,7 +3,14 @@
 Installing Docker
 
 ```
-docker run --name some-mysql -e MYSQL_ROOT_PASSWORD=password -p 3306:3306 -d mysql
+$ docker run --name some-mysql -e MYSQL_ROOT_PASSWORD=password -p 3306:3306 -d mysql
+```
+
+Put appropriate rights
+
+```
+mysql> create user 'artists'@'127.17.0.1' identified by 'artists_1';
+mysql> grant all on artists.* to 'artists'@'172.17.0.1';
 ```
 
 Running docker CLI
